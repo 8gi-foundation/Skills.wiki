@@ -5,15 +5,9 @@
 | | |
 |---|---|
 | Family | **record**: Governance, decisions, skills, research. The Foundation's memory and the craft of the work. |
-| Status | **active**. Commits through 2026-08-31; 3 open issues. |
-| Owner | 8TO Rishi (escalation: 8CO) |
+| Status | **active** |
 | Through-lines | `tl:self-evolving` Gets better every session; `tl:adopted` Escapes n=1 |
 | ISI series | chapter 2 |
-| Visibility | unknown (intent: public) |
-| Licence | unknown |
-| Default branch | unknown |
-| Last push | unknown |
-| Open issues / PRs | unknown |
 
 ## Why this is its own repository
 
@@ -25,7 +19,7 @@ Skills are the unit of self-evolution and must be forkable without the kernel. P
 
 ## Consumed by
 
-- [8gent-code](https://github.com/8gi-foundation/8gent-code): loads the markdown skill definitions the harness runs ([wiki](https://github.com/8gi-foundation/8gent-code/wiki))
+- `8gent-code` (Foundation, private), runtime: loads the markdown skill definitions the harness runs
 
 ## Roadmap
 
@@ -41,4 +35,17 @@ graph LR
   style r_Skills stroke-width:3px
 ```
 
-Full map: [8GI Org Atlas](https://github.com/8gi-foundation/8gi-governance/blob/main/docs/8GI-ORG-ATLAS.md) and the [ecosystem hub wiki](https://github.com/8gi-foundation/8gi-governance/wiki). Rendered 2026-09-01.
+Solid arrows are runtime, build, deploy, contract, install or template couplings. Dashed arrows are documentation or planned links.
+
+This page is generated from the 8GI Foundation's ecosystem manifest (updated 2026-09-01). Wiki: [Skills](https://github.com/8gi-foundation/Skills/wiki).
+
+| Live on GitHub | |
+|---|---|
+| Visibility | public |
+| Licence on GitHub | none |
+| Default branch | main |
+| Last push | 2026-08-31 |
+| Open issues / PRs | 3 / 0 |
+| Open epics | 0 |
+
+_Rendered 2026-09-01._

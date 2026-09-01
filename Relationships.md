@@ -4,21 +4,22 @@ Family **record**: Governance, decisions, skills, research. The Foundation's mem
 
 ## Depends on
 
-| Repo | How | Family | Status |
-|---|---|---|---|
-| none | | | |
+| Repo | Kind | How | Family | Status |
+|---|---|---|---|---|
+| none | | | | |
 
 ## Consumed by
 
-| Repo | How | Family | Status |
-|---|---|---|---|
-| [8gent-code](https://github.com/8gi-foundation/8gent-code/wiki) | loads the markdown skill definitions the harness runs | product | active |
+| Repo | Kind | How | Family | Status |
+|---|---|---|---|---|
+| `8gent-code` (Foundation, private) | runtime | loads the markdown skill definitions the harness runs | product | active |
 
 ## Siblings in the same family
 
-- [8gi-governance](https://github.com/8gi-foundation/8gi-governance/wiki): The Foundation's memory and operating system: constitution, decisions, boardroom minutes, member registry, the ecosystem manifest, and the public site at 8gi.org.
-- [R-and-D](https://github.com/8gi-foundation/R-and-D/wiki): Exploratory research notes across frontier technologies.
-- [iamlive-app](https://github.com/8gi-foundation/iamlive-app/wiki): Call-prep notes for a community-digest app idea. No code. A personal-scope candidate rather than Foundation work.
+- `8gent-bdh` (Foundation, private): Baby Dragon Hatchling orchestrator: trainer, gold set and PRD for a sovereign routing core inside the 8gent harness. Apache-2.0 fork of pathwaycom/bdh with MIT preserved.
+- `8gi-governance` (Foundation, private): The Foundation's memory and operating system: constitution, decisions, boardroom minutes, member registry, the ecosystem manifest, and the public site at 8gi.org.
+- `R-and-D` (Foundation, private): Exploratory research notes across frontier technologies.
+- `iamlive-app` (Foundation, private): Call-prep notes for a community-digest app idea. No code. A personal-scope candidate rather than Foundation work.
 
 ## Neighbourhood graph
 
@@ -30,4 +31,9 @@ graph LR
   style r_Skills stroke-width:3px
 ```
 
-Whole org: [Ecosystem graph](https://github.com/8gi-foundation/8gi-governance/wiki/Ecosystem-Graph).
+Text form of the same edges:
+
+- 8gent-code depends on 8gent-vessel (deploy): deploys its daemon to eight-vessel.fly.dev per DEPLOYMENT.md
+- 8gent-code depends on Skills (runtime): loads the markdown skill definitions the harness runs
+- 8gent-code depends on 8gi-governance (docs): governance, security and onboarding markdown originate there
+
