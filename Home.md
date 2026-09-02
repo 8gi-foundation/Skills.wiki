@@ -46,6 +46,6 @@ This page is generated from the 8GI Foundation's ecosystem manifest (updated 202
 | Default branch | main |
 | Last push | 2026-08-31 |
 | Open issues / PRs | 3 / 0 |
-| Open epics | 0 |
+| Open epics | 1 |
 
-_Rendered 2026-09-01._
+_Rendered 2026-09-02._
